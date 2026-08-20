@@ -1,7 +1,3 @@
-
-SELECT * FROM zazzleshop WHERE category = 'PixgioWallArt' ORDER BY title⚠️ Warning: Directory is not writable
-📝 Displaying README content instead:
-
 ============================================================
 # 🐾 Pixgio Wall Art Collection
 
